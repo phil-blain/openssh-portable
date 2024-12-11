@@ -693,6 +693,11 @@ main(int ac, char **av)
 	u_int j;
 	struct ssh_conn_info *cinfo = NULL;
 
+	int loop = 0;
+	while (loop == 0) {
+		sleep(1);
+	}
+
 	/* Ensure that fds 0, 1 and 2 are open or directed to /dev/null */
 	sanitise_stdfd();
 
